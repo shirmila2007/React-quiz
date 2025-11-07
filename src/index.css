@@ -1,0 +1,24 @@
+.sign{
+  justify-content: center;
+  text-align: center;
+  border: 2px solid black;
+  width: 200px;
+  height: 200px;
+  margin-top: 200px;
+  margin-left: 600px;
+}
+.card{
+  text-align: center;
+  justify-content: center;
+}
+.card li{
+  border: 1px solid black;
+  padding: 20px;
+  justify-content: center;
+}
+.card ul li{
+  text-decoration: none;
+  display: inline;
+  
+
+}
